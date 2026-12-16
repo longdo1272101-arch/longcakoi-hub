@@ -78,7 +78,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .hero .sub{color:var(--cream-t);font-size:clamp(16px,1.7vw,18.5px);margin-top:20px;max-width:620px}
   .hero .act{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .hero-media{justify-self:end;width:100%;max-width:340px}
-  @media(max-width:880px){.hero-media{justify-self:center}}
+  @media(max-width:880px){.hero-media{justify-self:center;max-width:280px}}
+  @media(max-width:640px){
+    .hero{padding:40px 0 44px}
+    section{padding:46px 0}
+    .hero .act .btn{flex:1 1 140px}
+    .empty{padding:32px 18px}
+    .empty .act .btn,.final .act .btn{width:100%}
+    .about .quote{font-size:18px}
+    footer{padding:40px 0 26px}
+  }
   .hero-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:3px solid rgba(226,184,102,.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
 
   /* SECTION */
