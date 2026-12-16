@@ -79,7 +79,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .hero .sub{color:var(--cream-t);font-size:clamp(16px,1.7vw,18.5px);margin-top:20px;max-width:620px}
   .hero .act{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .hero-media{justify-self:end;width:100%;max-width:340px}
-  @media(max-width:880px){.hero-media{justify-self:center}}
+  @media(max-width:880px){.hero-media{justify-self:center;max-width:280px}}
+  @media(max-width:640px){
+    .hero{padding:40px 0 44px}
+    section{padding:46px 0}
+    .hero .act .btn{flex:1 1 140px}
+    .empty{padding:32px 18px}
+    .empty .act .btn,.final .act .btn{width:100%}
+    .about .quote{font-size:18px}
+    footer{padding:40px 0 26px}
+  }
   .hero-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:3px solid rgba(226,184,102,.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
 
   /* SECTION */
@@ -210,7 +219,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="hr"><a class="mbtn" href="/chu-de/" aria-expanded="false" aria-controls="mega" aria-label="Mở danh mục bài viết">☰<span>Chủ đề</span></a><a class="btn btn-red js-zalo" href="https://zalo.me/0979943026">Nhắn Zalo</a></div>
   </div>
   <div class="mega" id="mega"><div class="wrap">
-    <div class="mcols"><div class="mcol"><a class="mh" href="/chu-de/nuoc-ho-koi/">Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục</a><a href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="mcol"><a class="mh" href="/chu-de/loc-thiet-bi/">Lọc và thiết bị</a><a href="/chu-de/loc-thiet-bi/he-thong-loc/">Hệ thống lọc</a><a href="/chu-de/loc-thiet-bi/ve-sinh-loc/">Vệ sinh lọc</a><a href="/chu-de/loc-thiet-bi/sui-oxy/">Sủi oxy</a></div><div class="mcol"><a class="mh" href="/chu-de/cham-soc-ca/">Chăm sóc cá</a><a href="/chu-de/cham-soc-ca/cho-an/">Cho ăn</a><a href="/chu-de/cham-soc-ca/tha-ca-moi/">Thả cá mới</a><a href="/chu-de/cham-soc-ca/suc-khoe-ca/">Sức khỏe cá</a><a href="/chu-de/cham-soc-ca/mat-do-nuoi/">Mật độ nuôi</a></div><div class="mcol"><a class="mh" href="/chu-de/chon-ca-koi/">Chọn cá Koi</a><a href="/chu-de/chon-ca-koi/koi-nhat-koi-viet/">Koi Nhật và Koi Việt</a><a href="/chu-de/chon-ca-koi/dong-kohaku/">Dòng Kohaku</a></div></div>
+    <div class="mcols"><div class="mcol"><a class="mh" href="/chu-de/nuoc-ho-koi/">Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục, nổi bọt</a><a href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="mcol"><a class="mh" href="/chu-de/loc-thiet-bi/">Lọc và thiết bị</a><a href="/chu-de/loc-thiet-bi/he-thong-loc/">Hệ thống lọc</a><a href="/chu-de/loc-thiet-bi/ve-sinh-loc/">Vệ sinh lọc</a><a href="/chu-de/loc-thiet-bi/sui-oxy/">Sủi oxy</a></div><div class="mcol"><a class="mh" href="/chu-de/cham-soc-ca/">Chăm sóc cá</a><a href="/chu-de/cham-soc-ca/cho-an/">Cho ăn</a><a href="/chu-de/cham-soc-ca/tha-ca-moi/">Gửi cá và thả cá mới</a><a href="/chu-de/cham-soc-ca/suc-khoe-ca/">Sức khỏe cá</a><a href="/chu-de/cham-soc-ca/mat-do-nuoi/">Mật độ nuôi</a></div><div class="mcol"><a class="mh" href="/chu-de/chon-ca-koi/">Chọn cá Koi</a><a href="/chu-de/chon-ca-koi/koi-nhat-koi-viet/">Koi Nhật và Koi Việt</a><a href="/chu-de/chon-ca-koi/dong-kohaku/">Dòng Kohaku</a></div></div>
     <div class="mfoot"><a href="/chu-de/">Tất cả chủ đề</a><a href="/#bai-viet">Bài mới nhất</a><a class="mm" href="/">Trang chủ</a><a class="mm" href="https://koinhat.vn/">Cá Koi Nhật</a></div>
   </div></div>
 </header>
@@ -218,7 +227,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <div class="crumb"><a href="/">Trang chủ</a> › <a href="/chu-de/nuoc-ho-koi/">Nước hồ Koi</a> › Nước xanh, rêu tảo</div>
   <h1>Nước xanh, rêu tảo</h1>
   <p class="lead">1 bài trong thư mục Nước hồ Koi.</p>
-<div class="chips"><a href="/chu-de/nuoc-ho-koi/">Tất cả: Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục</a><a class="on" href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="posts"><a class="post-card" href="/nuoc-ho-ca-koi-bi-xanh-den-uv/"><img src="/assets/bai/nuoc-ho-ca-koi-bi-xanh-den-uv.jpg" alt="Cá Koi đỏ trong hồ nước ngả xanh" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Nước xanh, rêu tảo · 17/12/2026</span><h3>Nước hồ Koi bị xanh rêu tảo: có cần đèn UV không?</h3><p>Nước hồ Koi bị xanh, châm vi sinh mấy lần vẫn đục? Khi nào nên lắp đèn UV, đặt đèn ở ngăn nào và cách thử xem hồ còn cần đèn hay không.</p><span class="go">Đọc bài →</span></div></a></div>
+<div class="chips"><a href="/chu-de/nuoc-ho-koi/">Tất cả: Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục, nổi bọt</a><a class="on" href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="posts"><a class="post-card" href="/nuoc-ho-ca-koi-bi-xanh-den-uv/"><img src="/assets/bai/nuoc-ho-ca-koi-bi-xanh-den-uv.jpg" alt="Cá Koi đỏ trong hồ nước ngả xanh" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Nước xanh, rêu tảo · 17/12/2026</span><h3>Nước hồ Koi bị xanh rêu tảo: có cần đèn UV không?</h3><p>Nước hồ Koi bị xanh, châm vi sinh mấy lần vẫn đục? Khi nào nên lắp đèn UV, đặt đèn ở ngăn nào và cách thử xem hồ còn cần đèn hay không.</p><span class="go">Đọc bài →</span></div></a></div>
 </div></main>
 <footer><div class="wrap">
   <div class="cols">

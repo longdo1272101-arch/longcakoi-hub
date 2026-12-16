@@ -80,7 +80,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .hero .sub{color:var(--cream-t);font-size:clamp(16px,1.7vw,18.5px);margin-top:20px;max-width:620px}
   .hero .act{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .hero-media{justify-self:end;width:100%;max-width:340px}
-  @media(max-width:880px){.hero-media{justify-self:center}}
+  @media(max-width:880px){.hero-media{justify-self:center;max-width:280px}}
+  @media(max-width:640px){
+    .hero{padding:40px 0 44px}
+    section{padding:46px 0}
+    .hero .act .btn{flex:1 1 140px}
+    .empty{padding:32px 18px}
+    .empty .act .btn,.final .act .btn{width:100%}
+    .about .quote{font-size:18px}
+    footer{padding:40px 0 26px}
+  }
   .hero-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:3px solid rgba(226,184,102,.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
 
   /* SECTION */
@@ -211,7 +220,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="hr"><a class="mbtn" href="/chu-de/" aria-expanded="false" aria-controls="mega" aria-label="Mở danh mục bài viết">☰<span>Chủ đề</span></a><a class="btn btn-red js-zalo" href="https://zalo.me/0979943026">Nhắn Zalo</a></div>
   </div>
   <div class="mega" id="mega"><div class="wrap">
-    <div class="mcols"><div class="mcol"><a class="mh" href="/chu-de/nuoc-ho-koi/">Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục</a><a href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="mcol"><a class="mh" href="/chu-de/loc-thiet-bi/">Lọc và thiết bị</a><a href="/chu-de/loc-thiet-bi/he-thong-loc/">Hệ thống lọc</a><a href="/chu-de/loc-thiet-bi/ve-sinh-loc/">Vệ sinh lọc</a><a href="/chu-de/loc-thiet-bi/sui-oxy/">Sủi oxy</a></div><div class="mcol"><a class="mh" href="/chu-de/cham-soc-ca/">Chăm sóc cá</a><a href="/chu-de/cham-soc-ca/cho-an/">Cho ăn</a><a href="/chu-de/cham-soc-ca/tha-ca-moi/">Thả cá mới</a><a href="/chu-de/cham-soc-ca/suc-khoe-ca/">Sức khỏe cá</a><a href="/chu-de/cham-soc-ca/mat-do-nuoi/">Mật độ nuôi</a></div><div class="mcol"><a class="mh" href="/chu-de/chon-ca-koi/">Chọn cá Koi</a><a href="/chu-de/chon-ca-koi/koi-nhat-koi-viet/">Koi Nhật và Koi Việt</a><a href="/chu-de/chon-ca-koi/dong-kohaku/">Dòng Kohaku</a></div></div>
+    <div class="mcols"><div class="mcol"><a class="mh" href="/chu-de/nuoc-ho-koi/">Nước hồ Koi</a><a href="/chu-de/nuoc-ho-koi/nuoc-duc/">Nước đục, nổi bọt</a><a href="/chu-de/nuoc-ho-koi/nuoc-xanh-reu-tao/">Nước xanh, rêu tảo</a><a href="/chu-de/nuoc-ho-koi/ph-chi-so-nuoc/">pH và chỉ số nước</a><a href="/chu-de/nuoc-ho-koi/vi-sinh/">Vi sinh</a><a href="/chu-de/nuoc-ho-koi/nguon-nuoc/">Nguồn nước</a></div><div class="mcol"><a class="mh" href="/chu-de/loc-thiet-bi/">Lọc và thiết bị</a><a href="/chu-de/loc-thiet-bi/he-thong-loc/">Hệ thống lọc</a><a href="/chu-de/loc-thiet-bi/ve-sinh-loc/">Vệ sinh lọc</a><a href="/chu-de/loc-thiet-bi/sui-oxy/">Sủi oxy</a></div><div class="mcol"><a class="mh" href="/chu-de/cham-soc-ca/">Chăm sóc cá</a><a href="/chu-de/cham-soc-ca/cho-an/">Cho ăn</a><a href="/chu-de/cham-soc-ca/tha-ca-moi/">Gửi cá và thả cá mới</a><a href="/chu-de/cham-soc-ca/suc-khoe-ca/">Sức khỏe cá</a><a href="/chu-de/cham-soc-ca/mat-do-nuoi/">Mật độ nuôi</a></div><div class="mcol"><a class="mh" href="/chu-de/chon-ca-koi/">Chọn cá Koi</a><a href="/chu-de/chon-ca-koi/koi-nhat-koi-viet/">Koi Nhật và Koi Việt</a><a href="/chu-de/chon-ca-koi/dong-kohaku/">Dòng Kohaku</a></div></div>
     <div class="mfoot"><a href="/chu-de/">Tất cả chủ đề</a><a href="/#bai-viet">Bài mới nhất</a><a class="mm" href="/">Trang chủ</a><a class="mm" href="https://koinhat.vn/">Cá Koi Nhật</a></div>
   </div></div>
 </header>
@@ -256,7 +265,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Anh chị đang cho cá ăn mấy bữa một ngày, hồ bao nhiêu khối? Để lại bình luận, mình xem cùng.</p>
   </article>
 </div></main>
-<section class="lq"><div class="wrap"><div class="kicker">Đọc tiếp</div><h2 class="title">Bài liên quan</h2><div class="posts"><a class="post-card" href="/cach-tha-ca-koi-moi-mua-ve/"><img src="/assets/bai/cach-tha-ca-koi-moi-mua-ve.jpg" alt="Cá Koi nằm trong bao nước trước khi thả" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Thả cá mới</span><h3>Cách thả cá Koi mới mua về: hòa đàn là việc lớn</h3><span class="go">Đọc bài →</span></div></a><a class="post-card" href="/ca-koi-chet-dan-nguyen-nhan/"><img src="/assets/bai/ca-koi-chet-dan-nguyen-nhan.jpg" alt="Vài con Koi bơi trong hồ nước tối màu" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Sức khỏe cá</span><h3>Cá Koi chết dần từng con: 4 nguyên nhân hay gặp</h3><span class="go">Đọc bài →</span></div></a><a class="post-card" href="/ph-ho-ca-koi/"><img src="/assets/bai/ph-ho-ca-koi.jpg" alt="Hồ Koi dài nước trong, nhìn rõ đàn cá" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">pH và chỉ số nước</span><h3>pH hồ cá Koi bao nhiêu là tốt? Khung 7.2–8.2</h3><span class="go">Đọc bài →</span></div></a></div></div></section>
+<section class="lq"><div class="wrap"><div class="kicker">Đọc tiếp</div><h2 class="title">Bài liên quan</h2><div class="posts"><a class="post-card" href="/cach-tha-ca-koi-moi-mua-ve/"><img src="/assets/bai/cach-tha-ca-koi-moi-mua-ve.jpg" alt="Cá Koi nằm trong bao nước trước khi thả" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Gửi cá và thả cá mới</span><h3>Cách thả cá Koi mới mua về: hòa đàn là việc lớn</h3><span class="go">Đọc bài →</span></div></a><a class="post-card" href="/ca-koi-chet-dan-nguyen-nhan/"><img src="/assets/bai/ca-koi-chet-dan-nguyen-nhan.jpg" alt="Vài con Koi bơi trong hồ nước tối màu" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">Sức khỏe cá</span><h3>Cá Koi chết dần từng con: 4 nguyên nhân hay gặp</h3><span class="go">Đọc bài →</span></div></a><a class="post-card" href="/ph-ho-ca-koi/"><img src="/assets/bai/ph-ho-ca-koi.jpg" alt="Hồ Koi dài nước trong, nhìn rõ đàn cá" loading="lazy" width="1200" height="675"><div class="body"><span class="meta">pH và chỉ số nước</span><h3>pH hồ cá Koi bao nhiêu là tốt? Khung 7.2–8.2</h3><span class="go">Đọc bài →</span></div></a></div></div></section>
 <footer><div class="wrap">
   <div class="cols">
     <div><h4>Long Cá Koi</h4><p>Blog cá nhân của Đỗ Thanh Long. Kinh nghiệm nuôi cá Koi thật, nuôi cá là nuôi nước.</p></div>
